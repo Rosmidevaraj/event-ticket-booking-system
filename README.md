@@ -67,7 +67,7 @@ event-ticket-booking/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Rosmidevaraj/event-ticket-booking-system.git
 ```
 
 ### 2. Backend setup
@@ -118,9 +118,9 @@ Backend test execution:
 
 ## My AI Usage
 
-AI tools were used for learning, understanding requirements, debugging, and improving the implementation.
+ChatGPT (OpenAI) was used to understand requirements, learn concepts, implement features, debug errors, and prepare documentation.
 
-Complete AI conversation records are maintained in the `prompts` folder.
+AI usage documentation is available in the `prompts` folder.
 
 ## Author
 
